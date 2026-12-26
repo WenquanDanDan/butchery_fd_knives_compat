@@ -1,0 +1,21 @@
+{
+  "replace": true,
+  "values": [
+    "butchery:gold_cleaver",
+    "butchery:bone_cleaver",
+    "butchery:diamond_cleaver",
+    "butchery:netherite_cleaver",
+    "butchery:copper_cleaver",
+    "butchery:iron_cleaver",
+    "kaleidoscope_cookery:diamond_kitchen_knife",
+    "kaleidoscope_cookery:gold_kitchen_knife",
+    "kaleidoscope_cookery:iron_kitchen_knife",
+    "kaleidoscope_cookery:netherite_kitchen_knife",
+    "kaleidoscope_end:dragon_tooth_knife",
+    "kaleidoscope_nether:primitive_machete",
+    "kaleidoscope_twilight:blazing_iron_kitchen_knife",
+    "kaleidoscope_twilight:ironwood_kitchen_knife",
+    "kaleidoscope_twilight:knight_kitchen_knife",
+    "kaleidoscope_twilight:steelleaf_kitchen_knife"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "replace": true,
+  "values": [
+    "butchery:iron_skinning_knife",
+    "butchery:netherite_skinning_knife",
+    "butchery:gold_skinning_knife",
+    "butchery:copper_skinning_knife",
+    "butchery:bone_skinning_knife",
+    "butchery:diamond_skinning_knife",
+    "ends_delight:dragon_egg_shell_knife",
+    "ends_delight:dragon_tooth_knife",
+    "ends_delight:end_stone_knife",
+    "ends_delight:purpur_knife",
+    "farmersdelight:diamond_knife",
+    "farmersdelight:flint_knife",
+    "farmersdelight:golden_knife",
+    "farmersdelight:iron_knife",
+    "farmersdelight:netherite_knife",
+    "immortalers_delight:ancient_blade",
+    "immortalers_delight:bone_knife",
+    "immortalers_delight:pillager_knife",
+    "immortalers_delight:rusty_ancient_blade",
+    "moredelight:stone_knife",
+    "moredelight:wooden_knife",
+    "twilightdelight:fiery_knife",
+    "twilightdelight:helmet_crab_claw",
+    "twilightdelight:ice_knife",
+    "twilightdelight:ironwood_knife",
+    "twilightdelight:knightmetal_knife",
+    "twilightdelight:steeleaf_knife"
+  ]
+}
